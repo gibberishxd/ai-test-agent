@@ -1,4 +1,4 @@
-# PRODUCT BRIEF: AI Test Agent
+# PRODUCT BRIEF: Shakedown
 
 ## 1. What we're building
 A B2B web product. A team pastes the URL of their web app, an AI agent explores it like a
